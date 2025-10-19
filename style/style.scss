@@ -1,0 +1,43 @@
+//set attributes for all elements
+*,
+::after,
+::before{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+//set attributes for wrapper
+.wrapper{
+    height: 100vh;
+    background-color: rgba(233, 245, 219);
+    //set attributes for calculator body
+    .calculator-body{
+        height: 430px;
+        width: 330px;
+        border-radius: 3%;
+        background-color: rgb(135, 152, 106);
+        box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+        //set attributes for result text
+        .result-text{
+            color: rgb(223, 235, 207);
+            font-size: 40px;
+            width: 100%;
+        }
+        //set attributes for buttons
+        .buttons{
+            button{
+                font-size: 26px;
+            }
+            .norm-btn{
+                background-color: rgb(181, 201, 154);
+                color: rgb(80, 92, 61);
+            }
+            .spec-btn{
+                background-color: rgb(80, 92, 61);
+                color: rgb(181, 201, 154);
+            }
+        }
+    }
+}
